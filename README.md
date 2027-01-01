@@ -1,12 +1,14 @@
-# 课舟 KeZhou
+# 课舟 KeZhou ｜ 超星学习通助手
 
-课舟是一款用于超星学习通的课程助手，支持视频动态倍速、章节切换和 AI 辅助练习。
+课舟是一款适用于超星学习通（Chaoxing / Xuexitong）的油猴脚本。它能根据视频剩余时长动态调整倍速、自动切换章节，也能为章节测验和作业提供 AI 辅助答题。
+
+[安装学习通脚本](https://raw.githubusercontent.com/14qwq14/KeZhou-Chaoxing-Xuexitong/main/userscript/kezhou.user.js) · [下载完整项目](https://github.com/14qwq14/KeZhou-Chaoxing-Xuexitong/archive/refs/heads/main.zip) · [反馈问题](https://github.com/14qwq14/KeZhou-Chaoxing-Xuexitong/issues)
 
 浏览器用户脚本负责识别题目、填写答案和控制视频播放。Node.js 后端只监听本机的 `127.0.0.1`，通过 OpenAI 兼容接口请求模型。
 
 ## 快速开始
 
-1. 安装 Node.js 18 或更高版本，以及支持用户脚本的浏览器扩展，例如 Tampermonkey。
+1. 下载并解压完整项目，安装 Node.js 18 或更高版本，以及支持用户脚本的浏览器扩展，例如 Tampermonkey。
 2. 在 Windows 上双击 **启动服务.bat**。首次运行会安装依赖并创建、打开 `api-server/.env`。
 3. 填写模型服务地址 `OPENAI_API_URL`、密钥 `OPENAI_API_KEY` 和模型名称 `OPENAI_API_MODEL`。保存后再次双击 **启动服务.bat**，等待依赖安装结束并保持服务窗口开启。
 4. 打开 [kezhou.user.js](userscript/kezhou.user.js)，在 GitHub 点击 **Raw** 安装。也可以下载脚本后在扩展中本地导入。若安装过「超星学习通AI刷题助手」，请先停用旧脚本，安装后重新核对配置。

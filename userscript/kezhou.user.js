@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         课舟 KeZhou · 学习通助手
 // @namespace    https://github.com/14qwq14/KeZhou
-// @version      2.2.0
+// @homepageURL  https://github.com/14qwq14/KeZhou-Chaoxing-Xuexitong
+// @version      2.2.1
 // @author       fysh
-// @description  支持学习通课程视频动态倍速、章节切换及通过本地服务进行 AI 辅助练习。
+// @description  支持超星学习通课程视频动态倍速、章节切换及通过本地服务进行 AI 辅助练习。
 // @icon         https://www.google.com/s2/favicons?domain=chaoxing.com
 // @match        *://*.chaoxing.com/*
 // @match        *://*.edu.cn/*
