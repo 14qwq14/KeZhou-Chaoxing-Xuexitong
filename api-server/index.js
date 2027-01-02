@@ -48,7 +48,7 @@ app.post('/search/batch', express.json({ limit: '8mb' }), async (req, res) => {
   });
   res.flushHeaders();
   const count = Math.min(concurrency ?? questions.length, questions.length);
-  console.log(`[课舟] 收到 ${questions.length} 题，并发数 ${count}`);
+  console.log(`[超星学习通AI助手] 收到 ${questions.length} 题，并发数 ${count}`);
   let next = 0;
   async function worker() {
     while (!res.destroyed && next < questions.length) {
@@ -58,7 +58,7 @@ app.post('/search/batch', express.json({ limit: '8mb' }), async (req, res) => {
       try {
         const answer = await getAnswerForChaoxing(question, options, type, false, questionData);
         result = { index, answer };
-        logAnswer(`[课舟] 第 ${index + 1} 题`, answer);
+        logAnswer(`[超星学习通AI助手] 第 ${index + 1} 题`, answer);
       } catch (error) {
         result = { index, error: error.message || '查询失败' };
       }
@@ -81,13 +81,13 @@ app.post('/search', async (req, res) => {
   try {
     const { question, options, type, questionData, workType } = req.body;
     
-    console.log(`[课舟] 收到请求:`, { question, type, options: typeof options });
+    console.log(`[超星学习通AI助手] 收到请求:`, { question, type, options: typeof options });
 
     // 调用答题逻辑
     const strictExamAnswer = workType === 'ks' && ['0', '1', '3'].includes(String(type));
     const answer = await getAnswerForChaoxing(question, options, type, strictExamAnswer, questionData);
     
-    logAnswer('[课舟] 返回答案', answer);
+    logAnswer('[超星学习通AI助手] 返回答案', answer);
 
     res.json({
       code: 200,
@@ -100,7 +100,7 @@ app.post('/search', async (req, res) => {
       }
     });
   } catch (error) {
-    console.error('[课舟] 错误:', error.message);
+    console.error('[超星学习通AI助手] 错误:', error.message);
     console.error(error.stack);
     res.json({
       code: 10003,

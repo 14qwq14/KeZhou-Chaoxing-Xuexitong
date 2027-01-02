@@ -1,8 +1,8 @@
-# 课舟 KeZhou ｜ 超星学习通助手
+# 超星学习通AI助手
 
-课舟是一款适用于超星学习通（Chaoxing / Xuexitong）的油猴脚本。它能根据视频剩余时长动态调整倍速、自动切换章节，也能为章节测验和作业提供 AI 辅助答题。
+超星学习通AI助手是一款适用于超星学习通（Chaoxing / Xuexitong）的油猴脚本。它能根据视频剩余时长动态调整倍速、自动切换章节，也能为章节测验和作业提供 AI 辅助答题。
 
-[安装学习通脚本](https://raw.githubusercontent.com/14qwq14/KeZhou-Chaoxing-Xuexitong/main/userscript/kezhou.user.js) · [下载完整项目](https://github.com/14qwq14/KeZhou-Chaoxing-Xuexitong/archive/refs/heads/main.zip) · [反馈问题](https://github.com/14qwq14/KeZhou-Chaoxing-Xuexitong/issues)
+[安装学习通脚本](https://raw.githubusercontent.com/14qwq14/Chaoxing-Xuexitong-AI-Assistant/main/userscript/kezhou.user.js) · [下载完整项目](https://github.com/14qwq14/Chaoxing-Xuexitong-AI-Assistant/archive/refs/heads/main.zip) · [反馈问题](https://github.com/14qwq14/Chaoxing-Xuexitong-AI-Assistant/issues)
 
 浏览器用户脚本负责识别题目、填写答案和控制视频播放。Node.js 后端只监听本机的 `127.0.0.1`，通过 OpenAI 兼容接口请求模型。
 
@@ -11,7 +11,7 @@
 1. 下载并解压完整项目，安装 Node.js 18 或更高版本，以及支持用户脚本的浏览器扩展，例如 Tampermonkey。
 2. 在 Windows 上双击 **启动服务.bat**。首次运行会安装依赖并创建、打开 `api-server/.env`。
 3. 填写模型服务地址 `OPENAI_API_URL`、密钥 `OPENAI_API_KEY` 和模型名称 `OPENAI_API_MODEL`。保存后再次双击 **启动服务.bat**，等待依赖安装结束并保持服务窗口开启。
-4. 打开 [kezhou.user.js](userscript/kezhou.user.js)，在 GitHub 点击 **Raw** 安装。也可以下载脚本后在扩展中本地导入。若安装过「超星学习通AI刷题助手」，请先停用旧脚本，安装后重新核对配置。
+4. 打开 [kezhou.user.js](userscript/kezhou.user.js)，在 GitHub 点击 **Raw** 安装。也可以下载脚本后在扩展中本地导入。若安装过旧版「课舟 KeZhou · 学习通助手」或「超星学习通AI刷题助手」，请先停用旧脚本，安装后重新核对配置。
 5. 刷新学习通课程页面，点击悬浮按钮并打开配置。默认后端地址为 `http://127.0.0.1:3000/search`。若首选端口被占用，后端会依次尝试后续 10 个端口，再由系统分配空闲端口。请将启动窗口打印的完整地址复制到“后端接口”，保存并刷新页面。可将 `.env` 中的 `PORT` 设为常用空闲端口，或设为 0 让系统动态分配。
 
 在服务窗口按 Ctrl+C 可以退出。Windows 的 **停止服务.bat** 只匹配由同目录启动脚本启动的服务。
@@ -51,4 +51,4 @@ npm start
 
 ## 致谢
 
-课舟基于原项目 `chaoxing-script-ai` 修改，原用户脚本署名为 fysh。
+超星学习通AI助手基于原项目 `chaoxing-script-ai` 修改，原用户脚本署名为 fysh。

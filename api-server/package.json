@@ -1,7 +1,7 @@
 {
   "name": "kezhou-api",
   "version": "1.0.0",
-  "description": "课舟 KeZhou 的本地 AI 练习服务",
+  "description": "超星学习通AI助手的本地 AI 练习服务",
   "main": "index.js",
   "type": "module",
   "scripts": {
